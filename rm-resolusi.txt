@@ -3,3 +3,4 @@ rm resoulusi
 - konsisten mengikuti lomba 1 bulan 1x
 - rapihin linkedin
 - rapihin project project
+- membuat porject it 1 minggu 1x
